@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="app-header">
+            <h1 class="app-title">Todo List</h1>
+            <p class="app-subtitle">Stay organized and track what matters.</p>
+        </header>
+
+        <main class="todo-card">
+            <!-- Input row -->
+            <form id="todo-form" class="todo-form">
+                <input 
+                    type="text" 
+                    id="new-task" 
+                    placeholder="What do you need to do?" 
+                    autocomplete="off"
+                />
+                <button type="submit" id="add-btn">Add</button>
+            </form>
+
+            <!-- Filter bar -->
+            <div class="toolbar">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+                <button id="clear-completed-btn" class="secondary-btn">
+                    Clear Completed
+                </button>
+            </div>
+
+            <!-- Task list -->
+            <ul id="task-list" class="task-list">
+                <!-- Tasks injected via JS -->
+            </ul>
+
+            <!-- Footer row -->
+            <footer class="todo-footer">
+                <span id="task-count">0 tasks remaining</span>
+                <small class="hint">Your tasks are saved automatically.</small>
+            </footer>
+        </main>
+    </div>
+
+    <!-- App logic -->
+    <script src="script.js"></script>
+</body>
+</html>
